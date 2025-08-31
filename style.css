@@ -1,0 +1,73 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    background-color: #548687;
+    text-align:center;
+}
+/* this means jitani bhi screen dekhage uska 70 percent mai container will be seen isaki koi jagah nhi le sakta hain*/
+.container{
+    height:70vh;
+    display:flex;
+  /* flex-wrap:wrap;/*agr ek line sab agaya toh dusri lune mai karo*/
+   justify-content:center;
+   align-items: center;
+}
+/*this means 1% of the viewports smaller dimension*/
+.game{
+    height:60vmin;
+    width:60vmin;
+   display:flex;
+   flex-wrap:wrap;/*agr ek line sab agaya toh dusri lune mai karo*/
+   justify-content:center;
+   align-items: center;/*inn align and justify ki wajag se game box ka center mai aya hai*/
+   gap:1.5vmin;/*gap chahiye boxes  ka bichh toh uske main div ko  dedo*/
+}
+
+.box{
+     height:18vmin;/*we can write pixel px also*/
+     width:18vmin;/**vmin means 1% */
+     border-radius: 1rem;
+     border: none;
+     box-shadow: 0 0 1rem rgba(0,0,0,0.8);
+     font-size:8vmin;
+     color:#b0413e;
+     background-color: #ffffc7;
+}
+#reset-btn{
+    padding:1rem;
+    font-size:1.25rem;
+    background-color: #191913;
+    color:white;
+    border-radius:1rem;
+    border:none;
+}
+
+#new-btn{
+    padding:1rem;
+    font-size:1.25rem;
+    background-color: #191913;
+    color:white;
+    border-radius:1rem;
+    border:none;
+}
+
+#msg{
+    color: #ffffc7;
+    font-size:5vmin;
+}
+
+.msg-container{
+    height:100vmin ;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:column;
+    gap:4rem;
+}
+
+.hide{
+    display: none;
+}
